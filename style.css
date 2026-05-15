@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(90deg, #1354a5 0%, #041832 33.33%, #041832 66.67%, #01080E 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+body::before{
+    background-image: url("img/code.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1200px;
+    height: 600px;
+    background-image: url("img/Ruido.png");
+    position: relative;
+    border: 1px solid #1875E8;
+    box-shadow: 7px 7px 11px #1354a5;
+}
+
+.container-conteudo{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+}
+
+.container-informacao{
+    flex: 1;
+    padding: 20px;
+}
+
+.container-texto{
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 72px;
+}
+
+.texto-azul{
+    color: #1875e8;
+}
+
+h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 20px;
+}
